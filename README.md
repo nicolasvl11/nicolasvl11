@@ -1,6 +1,6 @@
 # Hi, I'm Nicolas
 
-Software Engineering student · Application Security · Berlin
+Software Engineering student, Application Security, Berlin
 
 ### Current projects
 
@@ -12,4 +12,4 @@ Software Engineering student · Application Security · Berlin
 - [sast-scanner-py](https://github.com/nicolasvl11/sast-scanner-py): a scanner that looks for security problems in Java and Python code
 - [appsec-graphql-api](https://github.com/nicolasvl11/appsec-graphql-api): a GraphQL API with limits and access control
 
-[LinkedIn](https://www.linkedin.com/in/nicolas-vl) · [All my repos](https://github.com/nicolasvl11?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/nicolas-vl) | [All my repos](https://github.com/nicolasvl11?tab=repositories)
